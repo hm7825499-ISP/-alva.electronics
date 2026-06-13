@@ -1,0 +1,10 @@
+{
+  "name": "Alva Electronics",
+  "short_name": "Alva",
+  "description": "Premium earbuds & smartwatches with nationwide delivery.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f6f3ea",
+  "theme_color": "#0e5e4e",
+  "icons": []
+}
